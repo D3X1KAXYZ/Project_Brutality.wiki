@@ -3,7 +3,7 @@
 ## The NEW Project Brutality
 _Please note: Project Brutality is currently in active development. Everything is subject to change and are not reflective of the final state._
 
-The tides of hell are changing and the hordes of demons are hungrier. What started as a mere add-on for one of the most influential and iconic DooM mods is getting a complete overhaul. Everything from the arsenal and hud to the monsters and gore. Even the way you maneuver has changed. Dash your way past Imp fireballs and former humans' bullets as you close the gap on your target or slide kick your way through a zombie scientist as you kite a revenant missile on your tail. However, even with this enhanced mobility set, the hell spawn have new tricks and aren't going down easily. <!--From being able to go prone to-->
+&Tab;The tides of hell are changing and the hordes of demons are hungrier. What started as a mere add-on for one of the most influential and iconic DooM mods is getting a complete overhaul. Everything from the arsenal and hud to the monsters and gore. Even the way you maneuver has changed. Dash your way past Imp fireballs and former humans' bullets as you close the gap on your target or slide kick your way through a zombie scientist as you kite a revenant missile on your tail. However, even with this enhanced mobility set, the hell spawn have new tricks and aren't going down easily. <!--From being able to go prone to-->
 
 
 <!--## Installing Project Brutality
