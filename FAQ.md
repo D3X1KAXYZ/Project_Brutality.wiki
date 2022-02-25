@@ -1,20 +1,100 @@
-<h1> Frequently Asked Questions</h1>
-<h2> &rang; Technical</h2>
-<H3> &rang;&rang; Ports</H3>
-<H4> &rang;&rang;&rang; ZDooM based ports (GZDooM/LZDooM)</H4>
-<H4> &rang;&rang;&rang; Mobile Ports</H4>
- 
+# Frequently Asked Questions
 
-<h4>&rang;&rang;&rang; Zandronum <sup>not compatible</sup></h4><details><summary>More Info</summary>
+<h3>Ports</h3>
+<details open><summary>Show/Hide</summary>
 
-<H5> <u>Does this work with Zandronum?</u></H5>
-> No, sadly. Zandronum does not support ZScript or anonymous functions which are features that PB 3.0 uses and heavily relies on.
-
-<H5> <u> Will there ever be a Zandronum patch or version made?</u></H5>
-> Unless Zandronum gains support for ZScript, a **Official** PB3.0 build/patch is off the tables.
-<H6> &rdca;<u>What about `Insert "Fan made PB for Zandronum" here`?</u></H6>
-> It is an unofficial fan made project. We are not involved with any Zandronum ports.
-<H6> &rdca;<u>Is it ok if I port it over to Zandronum?</u></H6>
-> You are welcome to try, though do be respectful of our work and use proper modding etiquette.
-
+<h5><u>What port do I use to PB3.0?</u></h5>
+<table>
+  <thead>
+	<th>Source<br>Port</th>
+	<th>Minimum<br>Version</th>
+	<th>Notes</th>
+  </thead>
+  <tbody>
+	<tr>
+		<td><b>GZDooM</b></td>
+		<td><b>4.5.0</b></td>
+		<td><b>Use the latest version for guaranteed compatibility</b></td>
+	</tr>
+	<tr>
+		<td>LZDooM</td>
+		<td>3.88a</td>
+		<td>May be discontinued at anytime. Compatibility is not guaranteed.</td>
+	</tr>
+	<tr>
+		<td>Zandronum</td>
+		<td><b>Not supported</b></td>
+		<td><li>Zandronum does not support ZScript.</li> <blockquote> There are no Official versions of PB3.0 for Zandronum, nor are there plans to make one.<br>Any Zandronum pb3.0 builds are fan made and have no affiliation to the project.<br>We are not responsible for any bugs or the development of said mods</blockquote></td>
+	</tr>
+  </tbody>
+</table>
+<dl>
+	<dt><h4><u>How do I play on IOS?</u></h4></dt>
+	<dd><blockquote> Sadly, there currently is no known PB compatible GZDooM port for IOS</blockquote></dd>
+	<dt><h4><u>How do I play on Android?</u></h4></dt>
+	<dd><blockquote>You can play using <a title="Buy it here" href="https://play.google.com/store/apps/details?id=com.opentouchgaming.deltatouch&hl=en_US&gl=US">Delta Touch</a>.<Sup><b>Note:</b> We are not sponsored by or affiliated with Delta Touch or Open Touch Gaming.</Sup><br>There are currently no other PB compatible Gzdoom ports for android at the time of of writing this.</blockquote></dd>
+	<dt><h4><u>Is it ok if I port it over to Zandronum?</u></h4></dt>
+	<dd><blockquote>You are welcome to try, though do be respectful of our work and use proper modding etiquette.</blockquote></dd>
+</dl>
 </details>
+
+### Loaders and Add-ons <sup>The following section is a wip</sup>
+<!--
+<table>
+	<thead>
+		<tr>
+			<th></th>
+			<th></th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td></td>
+			<td></td>
+		</tr>
+	</tbody>
+</table>
+-->
+<h5>loaders</h5>
+The following loaders are
+<table>
+	<thead>
+		<tr>
+			<th>Loader</th>
+			<th>Pros</th>
+			<th>Cons</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>ZDL</td>
+			<td><li>A popular launcher<li>Simple and Flexible</td>
+			<td><li>configs dont always work<li>development is stale</td>
+		</tr>
+		<tr>
+			<td>DoomRunner</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>SSGL</td>
+			<td></td>
+		</tr>
+	</tbody>
+</table>
+Other launchers
+<table>
+	<thead>
+		<tr>
+			<th>Not Recommended</th>
+		</tr>
+		<tr>
+			<td>DML</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>ZDE</td>
+			<td><li>more game settings<li>Flexible<li>helpful for debugging<li>10 quick profile buttons</td>
+			<td><li>development is stale<li>only 1 pwad directory configurable in library</td>
+		</tr>
+	</tbody>
+</table>
