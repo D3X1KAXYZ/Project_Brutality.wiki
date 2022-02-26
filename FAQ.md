@@ -38,7 +38,8 @@
 </dl>
 </details>
 
-### Loaders and Add-ons <sup>The following section is a wip</sup>
+<h3>Loaders and Add-ons <sup>The following section is a wip</sup></h3>
+<details open><summary>Show/Hide</summary>
 <!--
 <table>
 	<thead>
@@ -55,21 +56,29 @@
 	</tbody>
 </table>
 -->
-<h5>loaders</h5>
-The following loaders are
+<!--<h4>loaders</h4>-->
+<dl>
+	<dt><h4><u>What is a loader?</u></h4></dt>
+	<blockquote><dd>A front end mod Loader/launcher is program that makes it easy to configure your source port of choice to run mods and add-ons</dd></blockquote>
+	<dt><u>Do I really need this? Drag and drop works just fine for me.</u></dt>
+	<blockquote><dd>We highly recommend one, as some mods and add-ons do not load properly. It also makes debugging issues and swapping mods in and out so much easier.</dd></blockquote>
+	<dt><H4><u>I am looking for a loader. Any recommendations?</u></H4></dt>
+</dl>
+
 <table>
 	<thead>
 		<tr>
 			<th>Loader</th>
 			<th>Pros</th>
 			<th>Cons</th>
+			<th>other notes</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
 			<td>ZDL</td>
 			<td><li>A popular launcher<li>Simple and Flexible</td>
-			<td><li>configs dont always work<li>development is stale</td>
+			<td><li>Configs dont always work<li>Development is stale</td>
 		</tr>
 		<tr>
 			<td>DoomRunner</td>
@@ -77,7 +86,9 @@ The following loaders are
 		</tr>
 		<tr>
 			<td>SSGL</td>
-			<td></td>
+			<td><li>Modern design<li>GUI Themes</li><li>perfect for beginners</li><li>good for casual players</li></td>
+			<td><li>Development is stale</li><li>Stuck in devpreview state</li><li>Not so great for veterans</li><li>not as flexible as the above</li></td>
+			<td><li>works best with simple directory layouts</li><li>may be a bit confusing for anyone familiar with other loaders</li><li>loading directories and files require command-line</li></td>
 		</tr>
 	</tbody>
 </table>
@@ -87,6 +98,7 @@ Other launchers
 		<tr>
 			<th>Not Recommended</th>
 		</tr>
+	<tbody>
 		<tr>
 			<td>DML</td>
 			<td></td>
@@ -98,3 +110,4 @@ Other launchers
 		</tr>
 	</tbody>
 </table>
+</details>
