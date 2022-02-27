@@ -90,7 +90,7 @@ Developer recommendations
 				<ul>
 					<li>Flexible</li>
 					<li>infinite preset list</li>
-					<li>plenty of config options</li>
+					<li>highly configurable DMFLAGS and multiplayer settings</li>
 				</ul>
 			</td>
 			<td>
