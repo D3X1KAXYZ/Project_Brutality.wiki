@@ -64,7 +64,10 @@
 	<blockquote><dd>We highly recommend one, as some mods and add-ons do not load properly. It also makes debugging issues and swapping mods in and out so much easier.</dd></blockquote>
 	<dt><H4><u>I am looking for a loader. Any recommendations?</u></H4></dt>
 </dl>
-
+<h5>
+Developer recommendations
+</h5>
+<sup><em><b>The following table of loaders are based on personal experiences, not cold hard facts. some info may not be entirely accurate.</b></em></sup>
 <table>
 	<thead>
 		<tr>
@@ -78,11 +81,32 @@
 		<tr>
 			<td>ZDL</td>
 			<td><li>A popular launcher<li>Simple and Flexible</td>
-			<td><li>Configs dont always work<li>Development is stale</td>
+			<td><li>Configs dont always work<li>Development is stale<li>No built-in library function</td>
+			<td><li>there are several different stale forks, making finding the latest version confusing</li></td>
 		</tr>
 		<tr>
 			<td>DoomRunner</td>
-			<td></td>
+			<td>
+				<ul>
+					<li>Flexible</li>
+					<li>infinite preset list</li>
+					<li>plenty of config options</li>
+				</ul>
+			</td>
+			<td>
+				<ul>
+					<li>No built-in mod library function</li>
+				</ul>
+			</td>
+			<td>
+				<ul>
+					<li>similar feature set and design to zde</li>
+					<ul>
+						<li>Does not have a built in console output logger</li>
+					</ul>
+					<li>development seems to be slow but active</li>
+				</ul>
+			</td>
 		</tr>
 		<tr>
 			<td>SSGL</td>
