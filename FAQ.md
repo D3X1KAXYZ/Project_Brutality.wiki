@@ -38,7 +38,7 @@
 </dl>
 </details>
 
-<h3>Loaders and Add-ons <sup>The following section is a wip</sup></h3>
+<h3>Loaders and Add-ons</h3>
 <details open><summary>Show/Hide</summary>
 <!--
 <table>
@@ -172,7 +172,28 @@ Other launchers
 			<li>Look through the console output for red error messages. Yellow messages can just be ignored as they are warnings, not errors.</li>
 			<li>If all else fails, remove/deselect all add-ons and start re-adding the add-ons one by one</li>
 			</ul></blockquote>
-	</ol></dd>
+	</ol>
+	</dd>
+	<dt><u><h4>Where can I find or share my add-ons for PB3.0?</h4></u></dt>
+	<blockquote><dd>
+		<li><a href="https://discord.gg/2hJxXPc">Project Brutality Public Discord Server</a></li>
+		<li><a Href="https://brutalrepository.pl/">The Brutal Repository</a></li>
+		<!--<li><a href="https://www.moddb.com/mods/project-brutality">Moddb page</a></li>-->
+		<li><a href="https://projectbrutality.com/">Project Brutality website</a></li>
+	</dd></blockquote>
 </dl>
+</details>
 
+<H3>Project Brutality</H3>
+<details open><summary>Show/Hide</summary>
+<dl>
+	<dt><u><h4>When will PB 3.0 be released?</h4></u></dt>
+	<blockquote><dd>When its done. We do not have a date or an estimate. It could come out tomorrow, it could come out in 10 years, or it could never come out. It would be nice if we could see the future, but we cannot. We have a lot of work to do, so please be patient. If you need your PB fix, play PB 2.03 or <a href="https://github.com/pa1nki113r/Project_Brutality/archive/refs/heads/master.zip"> download the 3.0 dev build.</a></dd></blockquote>
+	<dt>Why is it taking so long? BD came out years ago. Why don't my BD and old PB add-ons work with the latest dev build?</dt><br>
+	<blockquote><dd>Over the years, PB has evolved from a mere addon to a extended version of brutal doom. With 3.0, however, We are breaking away from BD entirely and completely overhauling the mod. Once the mod is finished, it will have a New gore system (powered by nashgore), new  monsters and AI, New weapons and sprites, etc. Currently, we are in the middle of the weapon overhaul, and have started overhauling some monster code. There is still a lot more to do, and nothing is exactly set in stone, so keep this in mind while playing.
+	<!--<br><br><details><summary><sub>Statement on PB/BD drama</sub></summary>
+<sub>The decision to overhaul and break away from bd comes after some bd private alpha resources ended up in public PB dev builds. This went against the agreement between mark and pain. To avoid issues and future problems, we have, respectfully, decided to part ways and go our own path. This decision should benefit both sides. Please do not harass either developer or their team.<br><br>
+<sub>NOTE TO SGT. MARK: We realize mistakes were made during the development of BDv21 on our end. Hopefully, with this split, we can move forward from this, atleast for the betterment of the doom modding community as whole. </sub></sub></details>//this may be removed later//--></dd></blockquote>
+	<dt></dt>
+</dl>
 </details>
