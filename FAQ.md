@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+<h1> Frequently Asked Questions </h1>
 
 <h3>Ports</h3>
 <details open><summary>Show/Hide</summary>
@@ -65,32 +65,32 @@
 	<dt><H4><u>I am looking for a loader. Any recommendations?</u></H4></dt>
 </dl>
 <h5>
-Developer recommendations
+Developer Recommendations
 </h5>
-<sup><em><b>The following table of loaders are based on personal experiences, not cold hard facts. some info may not be entirely accurate.</b></em></sup>
+<sup><em><b>The following tables of loaders are based on personal experiences, not cold hard facts. Some info may not be entirely accurate.</b></em></sup>
 <table>
 	<thead>
 		<tr>
 			<th>Loader</th>
 			<th>Pros</th>
 			<th>Cons</th>
-			<th>other notes</th>
+			<th>Notes</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<td>ZDL</td>
-			<td><li>A popular launcher<li>Simple and Flexible</td>
-			<td><li>Configs dont always work<li>Development is stale<li>No built-in library function</td>
-			<td><li>there are several different stale forks, making finding the latest version confusing</li></td>
+		<td><a Href="https://github.com/lcferrum/qzdl/releases"><abbr title="ZDoom launcher">ZDL</abbr></a></td>
+		<td><li>A popular launcher</li><li>Simple and Flexible</li></td>
+			<td><li>Configs dont always work</li><li>Development is stale</li><li>No built-in library function</li></td>
+			<td><li>There are several different stale forks, making finding the latest version confusing</li></td>
 		</tr>
 		<tr>
-			<td>DoomRunner</td>
+		<td><a href="https://github.com/Youda008/DoomRunner/releases">DoomRunner</a></td>
 			<td>
 				<ul>
 					<li>Flexible</li>
-					<li>infinite preset list</li>
-					<li>highly configurable DMFLAGS and multiplayer settings</li>
+					<li>Infinite preset list</li>
+					<li>Highly configurable DMFLAGS and multiplayer settings</li>
 				</ul>
 			</td>
 			<td>
@@ -100,19 +100,19 @@ Developer recommendations
 			</td>
 			<td>
 				<ul>
-					<li>similar feature set and design to zde</li>
+					<li>Similar feature set and design to zde</li>
 					<ul>
 						<li>Does not have a built in console output logger</li>
 					</ul>
-					<li>development seems to be slow but active</li>
+					<li>Development seems to be slow but active</li>
 				</ul>
 			</td>
 		</tr>
 		<tr>
-			<td>SSGL</td>
-			<td><li>Modern design<li>GUI Themes</li><li>perfect for beginners</li><li>good for casual players</li></td>
-			<td><li>Development is stale</li><li>Stuck in devpreview state</li><li>Not so great for veterans</li><li>not as flexible as the above</li></td>
-			<td><li>works best with simple directory layouts</li><li>may be a bit confusing for anyone familiar with other loaders</li><li>loading directories and files require command-line</li></td>
+		<td><a href="https://github.com/FreaKzero/ssgl-doom-launcher/releases"><abbr title="Super Shotgun Launcher">SSGL</abbr></a></td>
+			<td><li>Modern design<li>GUI Themes</li><li>Perfect for beginners</li><li>Good for casual players</li></td>
+			<td><li>Development is stale</li><li>Stuck in devpreview state</li><li>Not so great for veterans</li><li>Not as flexible as the above</li></td>
+			<td><li>Works best with simple directory layouts</li><li>May be a bit confusing for anyone familiar with other loaders</li><li>Loading directories and files with unrecognized extensions require command-line</li></td>
 		</tr>
 	</tbody>
 </table>
@@ -120,18 +120,59 @@ Other launchers
 <table>
 	<thead>
 		<tr>
-			<th>Not Recommended</th>
+			<th>Loader</th>
+			<th>Pros</th>
+			<th>Cons</th>
+			<th>Notes</th>
 		</tr>
 	<tbody>
 		<tr>
-			<td>DML</td>
-			<td></td>
+		<td><a Href="https://www.moddb.com/mods/doom-mod-loader/news/doom-mod-loader-v24-is-out"><abbr title="Doom mod loader">DML</abbr></a></td>
+			<td><li>Flexible</li><li>Library allows multiple paths</li><li>Port video and rendering settings</li></td>
+			<td><li>UI is window heavy</li><li>Has issues with UI refresh/updates</li></td>
+			<td><li>Might be a bit overwhelming at first</li><li>UI text and elements are not uniform</li><li>Loading directories and files with unrecognized extensions require command-line</li></td>
 		</tr>
 		<tr>
-			<td>ZDE</td>
-			<td><li>more game settings<li>Flexible<li>helpful for debugging<li>10 quick profile buttons</td>
-			<td><li>development is stale<li>only 1 pwad directory configurable in library</td>
+		<td><a Href="https://sourceforge.net/projects/zdexe/files/"><abbr title="ZDoom executor">ZDE</abbr></a></td>
+			<td><li>Multiplayer and video configuration settings</li><li>Flexible</li><li>Helpful for debugging</li><li>10 quick profile buttons</li></td>
+			<td><li>Development is stale<li>Only 1 pwad directory configurable in library</li></td>
+			<td><ul><li>Similar feature set to Doom Runner</li>
+			<ul>
+				<li>Would only recommend ZDE over Doom Runner if you are a developer</li>
+				<li>The ability to pipe zdoom output to ZDE's console is handy for debugging</li>
+			</ul>
+			<li>Using Ipk3s and other unconventional IWAD files requires deselecting <code>Options->Check for IWAD</code></li>
+			</ul>
+			</td>
 		</tr>
 	</tbody>
 </table>
+
+<dl>
+	<dt><u><h4>My add-ons won't load properly. I keep getting errors.</h4></u></dt>
+	<dd><ol>
+		<b><li>Make sure your load order is correct</li></b>
+		<ol>
+			<u><li>Maps</li></u>
+			<blockquote><dd>Maps come first in order for Project Brutality or any mods to override the necessary files to make it compatible.</dd></blockquote>
+			<u><li>Music Mods</li></u>
+			<blockquote><dd>Music mods come after maps so they can override any music that the map may have.</dd></blockquote>
+			<u><li>Main Mods</li></u>
+			<blockquote><dd>Project Brutality and other mods sit here so they can override the map files but don’t override addon files.</dd></blockquote>
+			<u><li>Mod Addons</li></u>
+			<blockquote><dd>Supported addons/mods come after your main mod so they don’t get overwritten and cause errors.</dd></blockquote>
+			<u><li>HUDs</li></u>
+			<blockquote><dd>Heads Up Display addons (HUDs) come last in order to get all the necessary items and mechanics integrated into the HUD.</dd></blockquote>
+		</ol>
+		<b><li>Check for any updates</li></b>
+		<b><li>Check your addons for compatibility issues</li></b>
+			<blockquote><ul>
+			<li>Add-ons of the same type may cause issues</li>
+			<li>Some addons may have their own load order requirements. You should consult any posts or documentation included with add-ons</li>
+			<li>Look through the console output for red error messages. Yellow messages can just be ignored as they are warnings, not errors.</li>
+			<li>If all else fails, remove/deselect all add-ons and start re-adding the add-ons one by one</li>
+			</ul></blockquote>
+	</ol></dd>
+</dl>
+
 </details>
