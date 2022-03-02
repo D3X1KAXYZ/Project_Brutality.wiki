@@ -109,9 +109,9 @@ Developer Recommendations
 			</td>
 		</tr>
 		<tr>
-		<td><a href="https://github.com/FreaKzero/ssgl-doom-launcher/releases"><abbr title="Super Shotgun Launcher">SSGL</abbr></a></td>
+		<td><a href="/FreaKzero/ssgl-doom-launcher/releases/tag/v2.0.0-devpreview.24"><abbr title="Super Shotgun Launcher">SSGL</abbr></a></td>
 			<td><li>Modern design<li>GUI Themes</li><li>Perfect for beginners</li><li>Good for casual players</li></td>
-			<td><li>Development is stale</li><li>Stuck in devpreview state</li><li>Not so great for veterans</li><li>Not as flexible as the above</li></td>
+			<td><li>Development is slow</li><li>Not so great for veterans</li><li>Not as flexible as the above</li></td>
 			<td><li>Works best with simple directory layouts</li><li>May be a bit confusing for anyone familiar with other loaders</li><li>Loading directories and files with unrecognized extensions require command-line</li></td>
 		</tr>
 	</tbody>
