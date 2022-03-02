@@ -19,7 +19,7 @@
 
 <dl>
 <dt>Step 1: Installing GZDoom.</dt>
-<dd>First, you’ll have to go to ZDoom’s main website and more specifically their download page, that being <a>https://zdoom.org/downloads</a>. My recommended version is the latest stable version of GZDoom if you have a more modern device, or LZDoom if you are willing to sacrifice mod compatibility for performance.</dd>
+<dd>First, you’ll have to go to ZDoom’s main website and more specifically their download page, that being <a href="https://zdoom.org/downloads">https://zdoom.org/downloads</a>. My recommended version is the latest stable version of GZDoom if you have a more modern device, or LZDoom if you are willing to sacrifice mod compatibility for performance.</dd>
 <dd>After downloading your preferred version of GZDoom/your specific source port, you should end up with a .zip which contains all the source port’s necessary files in order to run. You’re going to want to create a folder, preferably in a place you can organize your mods within, and then unzip that .zip file with a program like WinRAR or 7zip into said folder.</dd>
 <dd>After that, you’re done installing your source port and can move onto step 2!</dd>
 
