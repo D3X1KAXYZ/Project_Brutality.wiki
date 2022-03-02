@@ -1,1 +1,15 @@
-<a href="https://github.com/D3X1KAXYZ/Project_Brutality/wiki">Home</a>
+<base href="https://github.com/D3X1KAXYZ/Project_Brutality/wiki/">
+<nav>
+	<blockquote>
+		<a href=""><li>Home</li></a>
+		<a href="Setup-and-Installation"><li>Setup and Installation</li></a>
+		<a href="FAQ"><li>FAQ</li></a>
+		<a href="PB-Dev-Team"><li>PB Dev Team</li></a>
+		<a href="Dev-Recommendations"><li>Dev Recommendations</li></a>
+		<a href="Arsenal-and-Equipment"><li>Arsenal and Equipment</li></a>
+		<a href="Bestiary"><li>Bestiary</li></a>
+		<a href="PB-Voxel-Models"><li>PB Voxel Models</li></a>
+		<a href="Black-Mass-(Campaign)"><li>Black Mass (Campaign)</li></a>
+	</blockquote>
+</nav>
+</base>
