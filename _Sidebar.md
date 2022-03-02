@@ -1,6 +1,6 @@
 <base href="https://github.com/pa1nki113r/Project_Brutality/wiki/">
 <nav>
-	<blockquote>
+	<H4><blockquote>
 		<a href=""><li>Home</li></a>
 		<a href="Setup-and-Installation"><li>Setup and Installation</li></a>
 		<a href="FAQ"><li>FAQ</li></a>
@@ -10,6 +10,6 @@
 		<a href="Bestiary"><li>Bestiary</li></a>
 		<a href="PB-Voxel-Models"><li>PB Voxel Models</li></a>
 		<a href="Black-Mass-(Campaign)"><li>Black Mass (Campaign)</li></a>
-	</blockquote>
+	</blockquote></H4>
 </nav>
 </base>
