@@ -194,6 +194,7 @@ Other launchers
 	<!--<br><br><details><summary><sub>Statement on PB/BD drama</sub></summary>
 <sub>The decision to overhaul and break away from bd comes after some bd private alpha resources ended up in public PB dev builds. This went against the agreement between mark and pain. To avoid issues and future problems, we have, respectfully, decided to part ways and go our own path. This decision should benefit both sides. Please do not harass either developer or their team.<br><br>
 <sub>NOTE TO SGT. MARK: We realize mistakes were made during the development of BDv21 on our end. Hopefully, with this split, we can move forward from this, atleast for the betterment of the doom modding community as whole. </sub></sub></details>//this may be removed later//--></dd></blockquote>
-	<dt></dt>
+<dt><h4><u>The main menu is messed up. The logo and menu are overlapping.</u></h4></dt>
+<blockquote><dd>You need to Enable Clean menu scaling in GZDooM by turning the following setting off:<br><code>Full Options Menu → Miscellaneous Options → Disable Clean Menu Scaling.</code></dd></blockquote>
 </dl>
 </details>
