@@ -1,4 +1,4 @@
-<base href="https://github.com/D3X1KAXYZ/Project_Brutality/wiki/">
+<base href="https://github.com/pa1nki113r/Project_Brutality/wiki/">
 <nav>
 	<blockquote>
 		<a href=""><li>Home</li></a>
