@@ -1,7 +1,7 @@
 <base href="https://github.com/pa1nki113r/Project_Brutality/wiki/">
 <nav>
 	<H3><blockquote>
-		<a href=""><li>Home</li></a>
+		<a href="Home"><li>Home</li></a>
 		<a href="Setup-and-Installation"><li>Setup and Installation</li></a>
 		<a href="FAQ"><li>FAQ</li></a>
 		<a href="PB-Dev-Team"><li>PB Dev Team</li></a>
