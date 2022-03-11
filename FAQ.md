@@ -57,6 +57,7 @@ Developer Recommendations
 	<thead>
 		<tr>
 			<th>Loader</th>
+			<th>Platforms</th>
 			<th>Pros</th>
 			<th>Cons</th>
 			<th>Notes</th>
@@ -64,7 +65,28 @@ Developer Recommendations
 	</thead>
 	<tbody>
 		<tr>
-		<td><a Href="https://github.com/lcferrum/qzdl/releases"><abbr title="ZDoom launcher">ZDL</abbr></a></td>
+		<td><abbr title="ZDoom launcher">ZDL</abbr><br/><br/>Releases:<BR/><a Href="https://github.com/lcferrum/qzdl/releases" title="release date: May 2, 2019 
+Latest activity: May 22, 2019 (inactive)">3-1.1</a><BR/><a href="https://github.com/qbasicer/qzdl/releases/tag/v3.2.2.2-stable" title="original qzdl
+release date: Oct 26, 2013
+Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
+				<td><table>
+				<th>Fork</th>
+				<th>W</th>
+				<th>L</th>
+				<th>M</th>
+				<tr>
+				<th>lcferrum<br/>3-1.1</th>
+				<td><br/><abbr title="Executable Available">✅</abbr></td>
+				<td><br/><abbr title="binary Available">✅</abbr></td>
+				<td><br/><abbr title="can be compile"><img src="https://uc-emoji.azureedge.net/orig/74/df2717caf725b25104695788729780.png" height=18 alt1="⚠"/></abbr></td>
+				</tr>
+				<tr>
+				<th>qbasicer<br/>3.2.2.2</th>
+				<td><br/><abbr title="Executable Available">✅</abbr></td>
+				<td><br/><abbr title="Can be compiled for">❎</abbr></td>
+				<td><br/><abbr title="Can be compiled for">❎</abbr></td>
+				</tr>
+				</table>
 		<td><li>A popular launcher</li><li>Simple and Flexible</li></td>
 			<td><li>Configs dont always work</li><li>Development is stale</li><li>No built-in library function</li></td>
 			<td><li>There are several different forks, making finding the latest version confusing</li>
@@ -114,6 +136,7 @@ Other launchers
 	<thead>
 		<tr>
 			<th>Loader</th>
+			<th>Platforms</th>
 			<th>Pros</th>
 			<th>Cons</th>
 			<th>Notes</th>
@@ -121,12 +144,25 @@ Other launchers
 	<tbody>
 		<tr>
 		<td><a Href="https://www.moddb.com/mods/doom-mod-loader/news/doom-mod-loader-v24-is-out"><abbr title="Doom mod loader">DML</abbr></a></td>
+		<td><dl>
+		<dt>Stable</dt>
+		<dd>Windows (.exe)</dd>
+		<dt>Beta</dt>
+		<dd>Windows (.exe)</dd>
+		</dl></td>
 			<td><li>Flexible</li><li>Library allows multiple paths</li><li>Port video and rendering settings</li></td>
 			<td><li>UI is window heavy</li><li>Has issues with UI refresh/updates</li></td>
-			<td><li>Might be a bit overwhelming at first</li><li>UI text and elements are not uniform</li><li>Loading directories and files with unrecognized extensions require command-line</li></td>
+			<td><li>Might be a bit overwhelming at first</li><li>UI text and elements are not uniform</li><li>Loading directories and files with unrecognized extensions require command-line</li>
+			<li>Windows only</li></td>
 		</tr>
 		<tr>
 		<td><a Href="https://sourceforge.net/projects/zdexe/files/"><abbr title="ZDoom executor">ZDE</abbr></a></td>
+			<td><dl>
+			<dt>Stable</dt>
+			<dd>Windows (.exe)</dd>
+			<dt>Dev build (source)</dt>
+			<dd>most platforms</dd>
+			</dl></td>
 			<td><li>Multiplayer and video configuration settings</li><li>Flexible</li><li>Helpful for debugging</li><li>10 quick profile buttons</li></td>
 			<td><li>Development is active, but slow</li><li>Only 1 pwad directory configurable in library</li></td>
 			<td><ul><li>Similar feature set to Doom Runner</li>
@@ -135,6 +171,7 @@ Other launchers
 				<li>The ability to pipe zdoom output to ZDE's console is handy for debugging</li>
 			</ul>
 			<li>Using Ipk3s and other unconventional IWAD files requires deselecting <code>Options->Check for IWAD</code></li>
+			<li>released for windows, however can be built for other platforms</li>
 			</ul>
 			</td>
 		</tr>
