@@ -40,22 +40,7 @@
 
 <h3>Loaders and Add-ons</h3>
 <details open><summary>Show/Hide</summary>
-<!--
-<table>
-	<thead>
-		<tr>
-			<th></th>
-			<th></th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td></td>
-			<td></td>
-		</tr>
-	</tbody>
-</table>
--->
+
 <!--<h4>loaders</h4>-->
 <dl>
 	<dt><h4><u>What is a loader?</u></h4></dt>
@@ -82,7 +67,8 @@ Developer Recommendations
 		<td><a Href="https://github.com/lcferrum/qzdl/releases"><abbr title="ZDoom launcher">ZDL</abbr></a></td>
 		<td><li>A popular launcher</li><li>Simple and Flexible</li></td>
 			<td><li>Configs dont always work</li><li>Development is stale</li><li>No built-in library function</li></td>
-			<td><li>There are several different stale forks, making finding the latest version confusing</li></td>
+			<td><li>There are several different forks, making finding the latest version confusing</li>
+			<li>available for windows and linux</li></td>
 		</tr>
 		<tr>
 		<td><a href="https://github.com/Youda008/DoomRunner/releases">DoomRunner</a></td>
@@ -105,12 +91,19 @@ Developer Recommendations
 						<li>Does not have a built in console output logger</li>
 					</ul>
 					<li>Development seems to be slow but active</li>
+					<li>Available for Windows and linux</li>
+					<ul>
+						<li>linux is 64 bit dynamic only and requires additional libraries to run</li>
+						<ul>
+							<li> Arch Linux: Available through package manager</li>
+						</ul>
+					</ul>
 				</ul>
 			</td>
 		</tr>
 		<tr>
 		<td><a href="/FreaKzero/ssgl-doom-launcher/releases/tag/v2.0.0-devpreview.24"><abbr title="Super Shotgun Launcher">SSGL</abbr></a></td>
-			<td><li>Modern design<li>GUI Themes</li><li>Perfect for beginners</li><li>Good for casual players</li></td>
+			<td><li>Modern design<li>GUI Themes</li><li>Perfect for beginners</li><li>Good for casual players</li><li>Multi-platform (Windows, Mac, Linux)</li></td>
 			<td><li>Development is slow</li><li>Not so great for veterans</li><li>Not as flexible as the above</li></td>
 			<td><li>Works best with simple directory layouts</li><li>May be a bit confusing for anyone familiar with other loaders</li><li>Loading directories and files with unrecognized extensions require command-line</li></td>
 		</tr>
@@ -135,7 +128,7 @@ Other launchers
 		<tr>
 		<td><a Href="https://sourceforge.net/projects/zdexe/files/"><abbr title="ZDoom executor">ZDE</abbr></a></td>
 			<td><li>Multiplayer and video configuration settings</li><li>Flexible</li><li>Helpful for debugging</li><li>10 quick profile buttons</li></td>
-			<td><li>Development is stale<li>Only 1 pwad directory configurable in library</li></td>
+			<td><li>Development is active, but slow</li><li>Only 1 pwad directory configurable in library</li></td>
 			<td><ul><li>Similar feature set to Doom Runner</li>
 			<ul>
 				<li>Would only recommend ZDE over Doom Runner if you are a developer</li>
@@ -198,3 +191,20 @@ Other launchers
 <blockquote><dd>You need to Enable Clean menu scaling in GZDooM by turning the following setting off:<br><code>Full Options Menu → Miscellaneous Options → Disable Clean Menu Scaling.</code></dd></blockquote>
 </dl>
 </details>
+
+<!--
+<table>
+	<thead>
+		<tr>
+			<th></th>
+			<th></th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td></td>
+			<td></td>
+		</tr>
+	</tbody>
+</table>
+-->
