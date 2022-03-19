@@ -78,19 +78,19 @@ Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
 				<th>lcferrum<br/>3-1.1</th>
 				<td><br/><abbr title="Executable Available">✅</abbr></td>
 				<td><br/><abbr title="binary Available">✅</abbr></td>
-				<td><br/><abbr title="can be compile"><img src="https://uc-emoji.azureedge.net/orig/74/df2717caf725b25104695788729780.png" height=18 alt1="⚠"/></abbr></td>
+				<td><br/><abbr title="can be compiled for"><img src="https://uc-emoji.azureedge.net/orig/74/df2717caf725b25104695788729780.png" height=18 alt1="⚠"/></abbr></td>
 				</tr>
 				<tr>
 				<th>qbasicer<br/>3.2.2.2</th>
 				<td><br/><abbr title="Executable Available">✅</abbr></td>
-				<td><br/><abbr title="Can be compiled for">❎</abbr></td>
-				<td><br/><abbr title="Can be compiled for">❎</abbr></td>
+				<td><br/><abbr title="can be compiled for"><img src="https://uc-emoji.azureedge.net/orig/74/df2717caf725b25104695788729780.png" height=18 alt1="⚠"/></abbr></td>
+				<td><br/><abbr title="can be compiled for"><img src="https://uc-emoji.azureedge.net/orig/74/df2717caf725b25104695788729780.png" height=18 alt1="⚠"/></abbr></td>
 				</tr>
 				</table>
 		<td><li>A popular launcher</li><li>Simple and Flexible</li></td>
 			<td><li>Configs dont always work</li><li>Development is stale</li><li>No built-in library function</li></td>
-			<td><li>There are several different forks, making finding the latest version confusing</li>
-			<li>available for windows and linux</li></td>
+			<td><li>There are several different forks, making finding the latest version confusing.</li>
+			<li>version 3.2.2.2 is the last qbasicer build to include binaries.<br/>newer versions do exist but they require users to compile it themselves into a binary.</li></td>
 		</tr>
 		<tr>
 		<td><a href="https://github.com/Youda008/DoomRunner/releases">DoomRunner</a></td>
