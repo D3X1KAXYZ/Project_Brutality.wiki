@@ -57,24 +57,29 @@ Developer Recommendations
 	<thead>
 		<tr>
 			<th>Loader</th>
-			<th>Platforms</th>
 			<th>Pros</th>
 			<th>Cons</th>
 			<th>Notes</th>
+			<th colspan="4">Platforms</th>
 		</tr>
 	</thead>
 	<tbody>
-		<tr>
-		<td><abbr title="ZDoom launcher">ZDL</abbr><br/><br/>Releases:<BR/><a Href="https://github.com/lcferrum/qzdl/releases" title="release date: May 2, 2019 
+	<tr><td colspan="8"></td></tr>
+	<tr rowspan="3">
+		<td rowspan="3"><abbr title="ZDoom launcher">ZDL</abbr><br/><br/>Releases:<BR/><a Href="https://github.com/lcferrum/qzdl/releases" title="release date: May 2, 2019 
 Latest activity: May 22, 2019 (inactive)">3-1.1</a><BR/><a href="https://github.com/qbasicer/qzdl/releases/tag/v3.2.2.2-stable" title="original qzdl
 release date: Oct 26, 2013
 Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
-				<td><table>
+<td colspan="3"></td>
 				<th>Fork</th>
-				<th>W</th>
-				<th>L</th>
-				<th>M</th>
-				<tr>
+				<th><abbr title="Windows">W</abbr></th>
+				<th><abbr Title="Linux">L</abbr></th>
+				<th><abbr title="Mac OS">M</abbr></th>
+				</tr><tr>
+		<td rowspan="2"><li>A popular launcher</li><li>Simple and Flexible</li></td>
+			<td rowspan="2"><li>Configs dont always work</li><li>Development is stale</li><li>No built-in library function</li></td>
+			<td rowspan="2"><li>There are several different forks, making finding the latest version confusing.</li>
+			<li>Version 3.2.2.2 is the last qbasicer build to include binaries.<br/>Newer versions do exist but they require users to compile it themselves into a binary.</li></td>
 				<th>lcferrum<br/>3-1.1</th>
 				<td><br/><abbr title="Executable Available">✅</abbr></td>
 				<td><br/><abbr title="binary Available">✅</abbr></td>
@@ -85,49 +90,63 @@ Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
 				<td><br/><abbr title="Executable Available">✅</abbr></td>
 				<td><br/><abbr title="can be compiled for"><img src="https://uc-emoji.azureedge.net/orig/74/df2717caf725b25104695788729780.png" height=18 alt1="⚠"/></abbr></td>
 				<td><br/><abbr title="can be compiled for"><img src="https://uc-emoji.azureedge.net/orig/74/df2717caf725b25104695788729780.png" height=18 alt1="⚠"/></abbr></td>
-				</tr>
-				</table>
-		<td><li>A popular launcher</li><li>Simple and Flexible</li></td>
-			<td><li>Configs dont always work</li><li>Development is stale</li><li>No built-in library function</li></td>
-			<td><li>There are several different forks, making finding the latest version confusing.</li>
-			<li>version 3.2.2.2 is the last qbasicer build to include binaries.<br/>newer versions do exist but they require users to compile it themselves into a binary.</li></td>
 		</tr>
+		<tr><td colspan="8"></td></tr>
 		<tr>
-		<td><a href="https://github.com/Youda008/DoomRunner/releases">DoomRunner</a></td>
-			<td>
+		<td rowspan="2"><a href="https://github.com/Youda008/DoomRunner/releases">DoomRunner</a></td>
+		<td colspan="3"></td>
+		<th>other</th>
+				<th><abbr title="Windows">W</abbr></th>
+				<th><abbr Title="Linux">L</abbr></th>
+				<th><abbr title="Mac OS">M</abbr></th>
+		</tr><tr>
+			<td rowspan="1">
 				<ul>
 					<li>Flexible</li>
 					<li>Infinite preset list</li>
 					<li>Highly configurable DMFLAGS and multiplayer settings</li>
 				</ul>
 			</td>
-			<td>
+			<td rowspan="1">
 				<ul>
 					<li>No built-in mod library function</li>
 				</ul>
 			</td>
-			<td>
+			<td rowspan="1">
 				<ul>
 					<li>Similar feature set and design to zde</li>
 					<ul>
 						<li>Does not have a built in console output logger</li>
 					</ul>
 					<li>Development seems to be slow but active</li>
-					<li>Available for Windows and linux</li>
+<!--					<li>Available for Windows and linux</li>
 					<ul>
 						<li>linux is 64 bit dynamic only and requires additional libraries to run</li>
 						<ul>
 							<li> Arch Linux: Available through package manager</li>
 						</ul>
-					</ul>
+					</ul>-->
 				</ul>
 			</td>
-		</tr>
-		<tr>
-		<td><a href="/FreaKzero/ssgl-doom-launcher/releases/tag/v2.0.0-devpreview.24"><abbr title="Super Shotgun Launcher">SSGL</abbr></a></td>
-			<td><li>Modern design<li>GUI Themes</li><li>Perfect for beginners</li><li>Good for casual players</li><li>Multi-platform (Windows, Mac, Linux)</li></td>
-			<td><li>Development is slow</li><li>Not so great for veterans</li><li>Not as flexible as the above</li></td>
-			<td><li>Works best with simple directory layouts</li><li>May be a bit confusing for anyone familiar with other loaders</li><li>Loading directories and files with unrecognized extensions require command-line</li></td>
+				<td><a href="https://aur.archlinux.org/packages/doomrunner" title="Download via Package Manager">Arch-linux</a></td>
+				<td><br/><abbr title="Executable Available x32 and x64">✅</abbr></td>
+				<td><br/><abbr title="binary Available">✅</abbr></td>
+				<td><br/><abbr title="not compatible"><img src="https://uc-emoji.azureedge.net/orig/91/688d0305a605a283b2e17e04834192.png" height=18 width=18 alt="🚫"/></abbr></td>
+				</tr>
+				<tr></tr><tr><td colspan="8"></td></tr>
+		<tr rowspan="2">
+		<td rowspan="2"><a href="/FreaKzero/ssgl-doom-launcher/releases/tag/v2.0.0-devpreview.24"><abbr title="Super Shotgun Launcher">SSGL</abbr></a></td>
+		<td colspan="3"></td>
+				<th>W</th>
+				<th>L</th>
+				<th colspan="2">M</th>
+				</tr><tr>
+			<td rowspan="2"><li>Modern design<li>GUI Themes</li><li>Perfect for beginners</li><li>Good for casual players</li><li>Multi-platform (Windows, Mac, Linux)</li></td>
+			<td rowspan="2"><li>Development is slow</li><li>Not so great for veterans</li><li>Not as flexible as the above</li></td>
+			<td rowspan="2"><li>Works best with simple directory layouts</li><li>May be a bit confusing for anyone familiar with other loaders</li><li>Loading directories and files with unrecognized extensions require command-line</li></td>
+				<td><br/><abbr title="Executable Available">✅</abbr></td>
+				<td><br/><abbr title="binary Available">✅</abbr></td>
+				<td colspan="2"><br/><abbr title="binary Available">✅</abbr></td>
 		</tr>
 	</tbody>
 </table>
