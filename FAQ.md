@@ -1,3 +1,19 @@
+<!-- READ ME
+Please use HTML or Github Markdown when editing.
+
+editing resources:
+WYSIWYG editor: https://markdown-editor.github.io/
+Note: this editor is not specifically for GFM, so it does support some html, css, and js that GFM does not.
+
+Github flavored markdown and github wiki specific documentation:
+https://docs.github.com/en/get-started/writing-on-github
+https://docs.github.com/en/communities/documenting-your-project-with-wikis
+https://github.github.com/gfm/
+
+html reference:
+https://www.w3schools.com/
+-->
+
 <h1> Frequently Asked Questions </h1>
 
 <h3>Ports</h3>
@@ -41,7 +57,6 @@
 <h3>Loaders and Add-ons</h3>
 <details open><summary>Show/Hide</summary>
 
-<!--<h4>loaders</h4>-->
 <dl>
 	<dt><h4><u>What is a loader?</u></h4></dt>
 	<blockquote><dd>A front end mod Loader/launcher is program that makes it easy to configure your source port of choice to run mods and add-ons</dd></blockquote>
@@ -53,6 +68,10 @@
 Developer Recommendations
 </h5>
 <sup><em><b>The following tables of loaders are based on personal experiences, not cold hard facts. Some info may not be entirely accurate.</b></em></sup>
+<details><summary>Mobile Key</summary><table>
+<th rowspan=2>key</th><td>W</td><td>L</td><td>M</td><td>✅</td><td>⚠️</td><td>❌</td><td>❕</td><td>❓</td>
+<tr><td>Windows</td><td>Linux</td><td>Mac</td><td>Binary<br/>Available</td><td>Can be compiled for</td><td>not supported</td><td>some self assembly required</td><td>Unknown</td></tr>
+</table></details>
 <table>
 	<thead>
 		<tr>
@@ -66,7 +85,7 @@ Developer Recommendations
 	<tbody>
 	<tr><td colspan="8"></td></tr>
 	<tr rowspan="3">
-		<td rowspan="3"><abbr title="ZDoom launcher">ZDL</abbr><br/><br/>Releases:<BR/><a Href="https://github.com/lcferrum/qzdl/releases" title="release date: May 2, 2019 
+	<td rowspan="3"><abbr title="ZDoom launcher">ZDL</abbr><br/><sup>zdoom launcher</sup><br/><br/>Releases:<BR/><a Href="https://github.com/lcferrum/qzdl/releases" title="release date: May 2, 2019 
 Latest activity: May 22, 2019 (inactive)">3-1.1</a><BR/><a href="https://github.com/qbasicer/qzdl/releases/tag/v3.2.2.2-stable" title="original qzdl
 release date: Oct 26, 2013
 Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
@@ -83,13 +102,13 @@ Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
 				<th>lcferrum<br/>3-1.1</th>
 				<td><br/><abbr title="Executable Available">✅</abbr></td>
 				<td><br/><abbr title="binary Available">✅</abbr></td>
-				<td><br/><abbr title="can be compiled for"><img src="https://uc-emoji.azureedge.net/orig/74/df2717caf725b25104695788729780.png" height=18 alt1="⚠"/></abbr></td>
+				<td><br/><abbr title="can be compiled for">⚠️</abbr></td>
 				</tr>
 				<tr>
 				<th>qbasicer<br/>3.2.2.2</th>
 				<td><br/><abbr title="Executable Available">✅</abbr></td>
-				<td><br/><abbr title="can be compiled for"><img src="https://uc-emoji.azureedge.net/orig/74/df2717caf725b25104695788729780.png" height=18 alt1="⚠"/></abbr></td>
-				<td><br/><abbr title="can be compiled for"><img src="https://uc-emoji.azureedge.net/orig/74/df2717caf725b25104695788729780.png" height=18 alt1="⚠"/></abbr></td>
+				<td><br/><abbr title="can be compiled for">⚠️</abbr></td>
+				<td><br/><abbr title="can be compiled for">⚠️</abbr></td>
 		</tr>
 		<tr><td colspan="8"></td></tr>
 		<tr>
@@ -119,27 +138,20 @@ Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
 						<li>Does not have a built in console output logger</li>
 					</ul>
 					<li>Development seems to be slow but active</li>
-<!--					<li>Available for Windows and linux</li>
-					<ul>
-						<li>linux is 64 bit dynamic only and requires additional libraries to run</li>
-						<ul>
-							<li> Arch Linux: Available through package manager</li>
-						</ul>
-					</ul>-->
 				</ul>
 			</td>
 				<td><a href="https://aur.archlinux.org/packages/doomrunner" title="Download via Package Manager">Arch-linux</a></td>
 				<td><br/><abbr title="Executable Available x32 and x64">✅</abbr></td>
 				<td><br/><abbr title="binary Available">✅</abbr></td>
-				<td><br/><abbr title="not compatible"><img src="https://uc-emoji.azureedge.net/orig/91/688d0305a605a283b2e17e04834192.png" height=18 width=18 alt="🚫"/></abbr></td>
+				<td><br/><abbr title="not compatible">❌</abbr></td>
 				</tr>
 				<tr></tr><tr><td colspan="8"></td></tr>
 		<tr rowspan="2">
-		<td rowspan="2"><a href="/FreaKzero/ssgl-doom-launcher/releases/tag/v2.0.0-devpreview.24"><abbr title="Super Shotgun Launcher">SSGL</abbr></a></td>
+		<td rowspan="2"><a href="/FreaKzero/ssgl-doom-launcher/releases/tag/v2.0.0-devpreview.24"><abbr title="Super Shotgun Launcher">SSGL</abbr></a><br/><sub>super shotgun launcher</sub></td>
 		<td colspan="3"></td>
-				<th>W</th>
-				<th>L</th>
-				<th colspan="2">M</th>
+				<th>Windows</th>
+				<th>Linux</th>
+				<th colspan="2">Mac</th>
 				</tr><tr>
 			<td rowspan="2"><li>Modern design<li>GUI Themes</li><li>Perfect for beginners</li><li>Good for casual players</li><li>Multi-platform (Windows, Mac, Linux)</li></td>
 			<td rowspan="2"><li>Development is slow</li><li>Not so great for veterans</li><li>Not as flexible as the above</li></td>
@@ -240,27 +252,8 @@ Other launchers
 	<blockquote><dd>When its done. We do not have a date or an estimate. It could come out tomorrow, it could come out in 10 years, or it could never come out. It would be nice if we could see the future, but we cannot. We have a lot of work to do, so please be patient. If you need your PB fix, play PB 2.03 or <a href="https://github.com/pa1nki113r/Project_Brutality/archive/refs/heads/master.zip"> download the 3.0 dev build.</a></dd></blockquote>
 	<dt>Why is it taking so long? BD came out years ago. Why don't my BD and old PB add-ons work with the latest dev build?</dt><br>
 	<blockquote><dd>Over the years, PB has evolved from a mere addon to a extended version of brutal doom. With 3.0, however, We are breaking away from BD entirely and completely overhauling the mod. Once the mod is finished, it will have a New gore system (powered by nashgore), new  monsters and AI, New weapons and sprites, etc. Currently, we are in the middle of the weapon overhaul, and have started overhauling some monster code. There is still a lot more to do, and nothing is exactly set in stone, so keep this in mind while playing.
-	<!--<br><br><details><summary><sub>Statement on PB/BD drama</sub></summary>
-<sub>The decision to overhaul and break away from bd comes after some bd private alpha resources ended up in public PB dev builds. This went against the agreement between mark and pain. To avoid issues and future problems, we have, respectfully, decided to part ways and go our own path. This decision should benefit both sides. Please do not harass either developer or their team.<br><br>
-<sub>NOTE TO SGT. MARK: We realize mistakes were made during the development of BDv21 on our end. Hopefully, with this split, we can move forward from this, atleast for the betterment of the doom modding community as whole. </sub></sub></details>//this may be removed later//--></dd></blockquote>
+</dd></blockquote>
 <dt><h4><u>The main menu is messed up. The logo and menu are overlapping.</u></h4></dt>
 <blockquote><dd>You need to Enable Clean menu scaling in GZDooM by turning the following setting off:<br><code>Full Options Menu → Miscellaneous Options → Disable Clean Menu Scaling.</code></dd></blockquote>
 </dl>
 </details>
-
-<!--
-<table>
-	<thead>
-		<tr>
-			<th></th>
-			<th></th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td></td>
-			<td></td>
-		</tr>
-	</tbody>
-</table>
--->
