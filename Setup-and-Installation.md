@@ -1,3 +1,20 @@
+<!-- Editors Note [D3X]:--READ ME 
+Please use HTML or Github Markdown when editing.
+GFM and github wiki does not support iframes, forms, css/style, js/script, etc. Its annoying how restrictive it can be.
+
+editing resources:
+WYSIWYG editor: https://markdown-editor.github.io/
+Note: This editor is not specifically for GFM, so it does support some html, css, and js that GFM does not. You are welcome to use whatever editor you wish, this is just what I used.
+
+Github flavored markdown and github wiki specific documentation:
+https://docs.github.com/en/get-started/writing-on-github
+https://docs.github.com/en/communities/documenting-your-project-with-wikis
+https://github.github.com/gfm/
+
+html reference:
+https://www.w3schools.com/
+-->
+
 <h1>Basic Doom Mod Installation Guide</h1>
 
 <h2>This guide will cover the following:</h2>
@@ -79,3 +96,5 @@ This will go over all the steps to making a load order via your DOOM launcher to
 <dt>Base Keybindings</dt>
 <dd>GZDoom’s default controls can be unfathomable to some who change up their keybindings in various games so I highly suggest going through all of them to make sure they work well for you.</dd>
 </dl>
+
+<sub>Adapted from: Basic Installation Requirements for Doom Mods by Ted the Dragon</sub>
