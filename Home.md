@@ -1,12 +1,33 @@
+<!-- Editors Note [D3X]:--READ ME 
+Please use HTML or Github Markdown when editing.
+GFM and github wiki does not support iframes, forms, css/style, js/script, etc. Its annoying how restrictive it can be.
+
+editing resources:
+WYSIWYG editor: https://markdown-editor.github.io/
+Note: This editor is not specifically for GFM, so it does support some html, css, and js that GFM does not. You are welcome to use whatever editor you wish, this is just what I used.
+
+Github flavored markdown and github wiki specific documentation:
+https://docs.github.com/en/get-started/writing-on-github
+https://docs.github.com/en/communities/documenting-your-project-with-wikis
+https://github.github.com/gfm/
+
+html reference:
+https://www.w3schools.com/
+-->
+
 # PROJECR BRUTALITY 3.0 WIKI ![Project Brutality 3 logo](https://github.com/pa1nki113r/Project_Brutality/blob/master/HIRES/M_DOOMPB.png)
 
 ## The NEW Project Brutality
 _Please note: Project Brutality is currently in active development. Everything is subject to change and are not reflective of the final state._
 
-&Tab;The tides of hell are changing and the hordes of demons are hungrier. What started as a mere add-on for one of the most influential and iconic DooM mods is getting a complete overhaul. Everything from the arsenal and hud to the monsters and gore. Even the way you maneuver has changed. Dash your way past Imp fireballs and former humans' bullets as you close the gap on your target or slide kick your way through a zombie scientist as you kite a revenant missile on your tail. However, even with this enhanced mobility set, the hell spawn have new tricks and aren't going down easily. <!--From being able to go prone to-->
+The tides of hell are changing and the hordes of demons are hungrier. What started as a mere add-on for one of the most influential and iconic DooM mods is getting a complete overhaul. Everything from the arsenal and hud to the monsters and gore. Even the way you maneuver has changed. Dash your way past Imp fireballs and former humans' bullets as you close the gap on your target or slide kick your way through a zombie scientist as you kite a revenant missile on your tail. However, even with this enhanced mobility set, the hell spawn have new tricks and aren't going down easily. 
+<!-- From being able to go prone to --
+Editors Note [D3X]: writer's block. Need a second monster ai ability to complete this. -->
 
 
-<!--## Installing Project Brutality
+<!-- Editors Note [D3X]: this is from the PB repo readme. The idea here, originally, was to expand upon the readme a little for the wiki home page then have the other pages build and flesh out the rest. open to suggestions, etc--
+
+## Installing Project Brutality
 
 ### How To Download
 
@@ -40,4 +61,6 @@ Looking for add-ons or a place to share your personal PB add-on? Between the dis
 Steam: [DooM classics Complete bundle](https://store.steampowered.com/sub/18397/)
 GOG: [DooM II + Final DooM](https://www.gog.com/game/doom_ii_final_doom) | [The Ultimate DooM (DOOM I)](https://www.gog.com/game/the_ultimate_doom)
 What about Zandronum?: PB3.0 uses ZScript, annonymous functions, and other features that zandronum does not support.
-How can I play on IOS?: Sadly, there is no known PB3.0 Capable GZDooM source port for ios that we are aware of.-->
+How can I play on IOS?: Sadly, there is no known PB3.0 Capable GZDooM source port for ios that we are aware of.
+
+-->
