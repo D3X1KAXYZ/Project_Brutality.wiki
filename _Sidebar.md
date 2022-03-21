@@ -4,7 +4,7 @@
 <nav>
 	<H3><blockquote>
 		<a href="Home"><li>Home</li></a>
-		<a href="FAQ"><li>FAQ</li></a>
+		<a href="_FAQ"><li>FAQ</li></a>
 		<a href="Setup-and-Installation"><li>Setup and Installation</li></a>
 		<a href="Arsenal-and-Equipment"><li>Arsenal and Equipment</li></a>
 		<a href="Bestiary"><li>Bestiary</li></a>
